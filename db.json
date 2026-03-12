@@ -1,0 +1,38 @@
+{
+  "questions": [
+    {
+      "id": "1",
+      "question": "What is the capital of France ?",
+      "options": [
+        "Lyon",
+        "Marseille",
+        "Paris"
+      ],
+      "correctAnswer": 2,
+      "subject": "Geography"
+    },
+    {
+      "id": "2",
+      "question": "What is the result of 3 x 4 ?",
+      "options": [
+        "7",
+        "12",
+        "9"
+      ],
+      "correctAnswer": 1,
+      "subject": "Mathematics"
+    },
+    {
+      "id": "84a3",
+      "question": "kkkk",
+      "options": [
+        "hhh",
+        "bbb",
+        "bb"
+      ],
+      "correctAnswer": 2,
+      "subject": "Geography"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
